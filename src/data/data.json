@@ -1,0 +1,52 @@
+[
+    {
+        "id": "1" ,
+        "title": "OhmyFood" ,
+        "description": "Développer un site web statique en HTML CSS/SCSS pour l'entreprise Ohmyfood dans lequel les utilisateurs peuvent consulter les menus des restaurants partenaires.",
+        "image": "/images/Ohmyfood.webp",
+        "categorie": "Openclassroom",
+        "live": "https://clem-s87.github.io/Projet-4/"
+        
+    },
+    {
+        "id": "2",
+        "title": "Argent Bank",
+        "description": "Développer une application bancaire pour la banque Argent Bank, dans laquelle les utilisateurs peuvent gérer leur comptes et leurs données personnelles via une interface web dynamique.",
+        "image": "/images/ArgentBank.webp",
+        "categorie": "Openclassroom",
+        "live": "https://github.com/clem-s87/Projet-10"
+
+    },
+    {
+        "id": "3",
+        "title": "Les éditons Black-out",
+        "description": "Refonte du site web Les Éditions Black-out via Wordpress, mise en place de Woocommerce pour la commercialisation des livres.",
+        "image": "/images/Black-out.webp",
+        "categorie": "Perso",
+        "live": "https://les-editions-black-out.com/"
+    },
+    {
+        "id": "4",
+        "title": "Sophie bluel",
+        "description": "La photographe Sophie Bluel souhaite un site vitrine pour présenter ses projets et son portfolio, avec la possibilité pour l’administrateur de gérer ses contenus.",
+        "image": "/images/Sophiebluel.webp",
+        "categorie": "Openclassroom",
+         "live": "https://github.com/clem-s87/projet-6"
+    },
+    {
+        "id": "5",
+        "title": "Nina Carducci",
+        "description": "La photographe Nina Carducci souhaite améliorer son site existant afin qu’il soit plus rapide, mieux référencé et accessible à un plus grand nombre d’utilisateurs.",
+        "image": "/images/Ninacarducci.webp",
+        "categorie": "Openclassroom",
+        "live": "https://github.com/clem-s87/Projet-8"
+    },
+    {
+        "id": "6",
+        "title": "Kasa",
+        "description": "L’entreprise Kasa, spécialisée dans la location d’appartements entre particuliers, souhaite moderniser son site en développant une application web avec React, afin de proposer une meilleure expérience utilisateur.",
+        "image": "/images/Kasa.webp",
+        "categorie": "Openclassroom",
+        "live": "https://github.com/clem-s87/Projet-7"
+    }
+]

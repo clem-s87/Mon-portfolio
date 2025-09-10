@@ -1,0 +1,54 @@
+.projet-image {
+    height: 250px;
+}
+
+.container-projets {
+    display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   align-items: flex-start;
+   gap: 15px;
+}
+
+.container-cart {
+    border-radius: 10px;
+    background-color:#6C534E;;
+    width: 30%;
+    padding: 10px;
+}
+
+.container-cart-img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.collapse-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.arrow {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
+}
+
+.arrow.open {
+  transform: rotate(180deg);
+  width: 16px;
+  height: 16px;
+}
+
+.projet-description {
+  margin-top: 10px;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

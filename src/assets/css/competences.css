@@ -1,0 +1,23 @@
+.logo-competence {
+    height: 100px;
+    
+}
+
+.container-competences {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    
+}
+
+.competences {
+    background-color: red;
+    border-radius: 7px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.competences:hover {
+    transform: scale(1.1);
+    
+}

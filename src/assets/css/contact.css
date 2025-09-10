@@ -1,0 +1,15 @@
+.contact-reseaux {
+    background-color: aquamarine;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact-reseaux:hover {
+    transform: scale(1.1);
+}
+
+.container-reseaux {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
