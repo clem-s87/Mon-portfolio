@@ -32,7 +32,7 @@ function ProjetCard({ projet }) {
         className="collapse-header"
         onClick={() => setOpen(!open)}
       >
-        <h3>{projet.title}</h3>
+        <h3 className="titre-projet">{projet.title}</h3>
         <img
           src={Arrow}
           alt="arrow"

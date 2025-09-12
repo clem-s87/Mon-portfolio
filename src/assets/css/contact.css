@@ -1,7 +1,9 @@
 .contact-reseaux {
-    background-color: aquamarine;
+    background: linear-gradient(135deg, #A58E89, #6C534E, #3E302D);
     padding: 25px;
     border-radius: 10px;
+    color: #FFFFFF;
+    font-size: 18px;
 }
 
 .contact-reseaux:hover {
@@ -12,4 +14,24 @@
     display: flex;
     gap: 30px;
     justify-content: center;
+}
+
+.github-icon, .social-icon{
+    font-size: 25px;
+}
+
+#contact {
+    margin-bottom: 30px;
+}
+
+.contact-mail {
+    color: #6C534E;
+    border: solid 1px;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-mail:hover {
+    font-weight: bold;
 }

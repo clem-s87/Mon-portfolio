@@ -4,4 +4,23 @@
 
 footer {
     height: 90px;
+    background-color: #F6F6F6;
+    padding: 20px;
+}
+
+.footer-reseaux {
+    color: #6C534E;
+    
+    border-radius: 50%;
+    height: 25px;
+    width: 16px;
+    font-size: 23px;
+    padding: 4px;
+}
+
+.container-icon-footer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
 }

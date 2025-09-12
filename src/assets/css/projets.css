@@ -5,14 +5,19 @@
 .container-projets {
     display: flex;
    flex-direction: row;
+   justify-content: space-around;
    flex-wrap: wrap;
    align-items: flex-start;
    gap: 15px;
+   background-color: #F6F6F6;
+   padding: 25px;
+   border-radius: 10px;
 }
 
 .container-cart {
     border-radius: 10px;
-    background-color:#6C534E;;
+    background: linear-gradient(135deg, #A58E89, #6C534E, #3E302D);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
     width: 30%;
     padding: 10px;
 }
@@ -22,6 +27,10 @@
     width: 100%;
     object-fit: cover;
     border-radius: 10px;
+}
+
+.titre-projet {
+  color: #FFFFFF;
 }
 
 .collapse-header {
@@ -35,6 +44,7 @@
   width: 16px;
   height: 16px;
   transition: transform 0.3s ease;
+  color: #6C534E;
 }
 
 .arrow.open {
@@ -46,6 +56,7 @@
 .projet-description {
   margin-top: 10px;
   animation: fadeIn 1s ease;
+  color: #FFFFFF;
 }
 
 @keyframes fadeIn {

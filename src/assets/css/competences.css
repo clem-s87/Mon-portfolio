@@ -11,13 +11,25 @@
 }
 
 .competences {
-    background-color: red;
+    background-color: #FFFFFF;
+    color: #6C534E;
     border-radius: 7px;
     padding: 10px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 2px 4px rgba(108, 83, 78, 0.4);
+    cursor: pointer;
+    font-weight: bold;
 }
 
 .competences:hover {
     transform: scale(1.1);
-    
+}
+
+.container-bloccompetences {
+    background-color: #F6F6F6;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.titre-competences {
+    color: #6C534E;
 }
