@@ -6,9 +6,6 @@
 
 .container-apropos {
     display: flex;
-}
-
-.container-apropos {
     gap: 40px;
 }
 
@@ -32,4 +29,20 @@
     background: linear-gradient(#F6F6F6, #FFFFFF);
     border-radius: 10px;
     padding: 15px;
+}
+
+@media (max-width: 768px) {
+.container-apropos {
+    flex-direction: column;
+    align-items: center;
+}
+
+.apropos-texte {
+    width: 375px;
+    padding: 10px;
+}
+
+.texte-presentation {
+    width: 90%;
+}
 }

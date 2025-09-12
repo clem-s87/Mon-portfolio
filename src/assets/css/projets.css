@@ -63,3 +63,15 @@
   from { opacity: 0; transform: translateY(-5px); }
   to { opacity: 1; transform: translateY(0); }
 }
+
+@media (max-width: 768px) {
+  .container-projets {
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+  }
+
+  .container-cart {
+    width: 90%;
+  }
+}

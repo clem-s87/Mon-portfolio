@@ -33,3 +33,10 @@
 .titre-competences {
     color: #6C534E;
 }
+
+@media (max-width: 768px) {
+    .container-competences {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+}
