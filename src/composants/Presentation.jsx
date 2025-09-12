@@ -5,7 +5,7 @@ function presentation () {
     return (
         <section id="presentation">
             <div className="texte-presentation">
-                <img src="/images/photo-profil.webp" alt="Photo de profil" className="photo-profil"></img>
+                <img src="/Mon-portfolio/images/photo-profil.webp" alt="Photo de profil" className="photo-profil"></img>
                 <p>Bonjour je m'appelle Clément, j'ai 27 ans. Je suis développeur junior.  Passioné par le monde du numérique, j'ai commencé le code il y a environ 1 an. Actuellement à la recherche d'une alternance pour un bâchelor Concepteur développeur Web et mobile. </p>
             </div>
             <h1>À propos de moi</h1>
